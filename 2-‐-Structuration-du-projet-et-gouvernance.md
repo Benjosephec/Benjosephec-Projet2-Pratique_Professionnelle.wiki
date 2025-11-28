@@ -1,4 +1,4 @@
-**2.1 Structure d'équipe du projet**
+# 2.1 Structure d'équipe du projet
 
 Pour assurer la réussite du Plan de transformation numérique de
 l'Hôpital Saint-Charles, une structure d'équipe claire,
@@ -10,7 +10,7 @@ l'efficacité à chaque étape du projet.
 
 **🔹 Chef de projet (Project Manager)**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Assurer la gestion globale du projet et le respect de l'échéancier.
 
@@ -25,7 +25,7 @@ Préparer les rapports d'avancement et coordonner les réunions de suivi.
 
 **🔹 Analystes d'affaires**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Documenter les processus actuels et identifier les améliorations
 possibles.
@@ -40,7 +40,7 @@ Participer aux tests utilisateurs (UAT).
 
 **🔹 Architecte TI / Infrastructure**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Concevoir l'architecture technologique cible.
 
@@ -53,7 +53,7 @@ Encadrer les enjeux de performance et de haute disponibilité.
 
 **🔹 Spécialiste Cyber sécurité / Protection des données**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Intégrer les exigences légales (Loi 25, LPRPDE) dans la planification.
 
@@ -67,7 +67,7 @@ Superviser les tests de pénétration et audits de sécurité.
 
 **🔹 Consultant clinique (médecin ou infirmier désigné)**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Garantir l'alignement du projet avec les besoins cliniques réels.
 
@@ -78,7 +78,7 @@ patients).
 
 **🔹 Chargé de formation et adoption du changement**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Préparer les guides utilisateurs et modules de formation.
 
@@ -88,7 +88,7 @@ Mesurer le niveau d'adoption et proposer des actions correctives.
 
 **🔹 Responsable communication interne**
 
-*[Responsabilités]{.underline}* :
+**Responsabilités :**
 
 Gérer les communications officielles liées au projet.
 
