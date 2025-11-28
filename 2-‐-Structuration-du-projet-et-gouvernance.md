@@ -1,4 +1,4 @@
-# 2.1 Structure d'équipe du projet
+## 2.1 Structure d'équipe du projet
 
 Pour assurer la réussite du Plan de transformation numérique de
 l'Hôpital Saint-Charles, une structure d'équipe claire,
@@ -96,7 +96,7 @@ Préparer les avis, bulletins d'information, réunions d'information.
 
 S'assurer de la transparence et de la cohésion entre les équipes.
 
-**2.2 Méthodes de travail recommandées**
+## 2.2 Méthodes de travail recommandées
 
 -   Approche Agile
 
