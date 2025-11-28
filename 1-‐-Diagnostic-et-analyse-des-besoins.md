@@ -1,4 +1,4 @@
-# 1.1 Situation actuelle de l'hôpital st-Charles
+## 1.1 Situation actuelle de l'hôpital st-Charles
 
 L'Hôpital Saint-Charles repose encore largement sur des processus
 manuels et sur l'utilisation de dossiers papier. Cette situation crée
@@ -27,7 +27,7 @@ de protection des renseignements personnels. Globalement, l'hôpital
 fonctionne encore dans un mode analogique alors que ses besoins réels
 exigent une infrastructure numérique moderne, intégrée et sécurisée.
 
-# 1.2 Identification des besoins en modernisations
+## 1.2 Identification des besoins en modernisations
 
 Pour répondre à ces défis, l'Hôpital Saint-Charles a besoin d'une
 modernisation en profondeur de ses systèmes et de ses pratiques. Le
@@ -73,7 +73,7 @@ serveurs sécurisés, solutions infonuagiques ou hybrides adaptées aux
 données sensibles et stratégies robustes de sauvegarde et de reprise
 après sinistre.
 
-# 1.3 Écart entre la situation actuelle et la vision cible
+## 1.3 Écart entre la situation actuelle et la vision cible
 
 En comparant la situation actuelle et la vision cible, on constate des
 écarts importants à plusieurs niveaux. Sur le plan technologique,
