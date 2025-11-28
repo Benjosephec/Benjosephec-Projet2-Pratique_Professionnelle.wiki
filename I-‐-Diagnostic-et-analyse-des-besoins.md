@@ -107,31 +107,4 @@ incidents et de transparence envers les patients. Réduire cet écart est
 essentiel pour éviter des risques juridiques, des atteintes à la vie
 privée et des pertes de confiance.
 
-  ----------------- ---------------------------- -------------------------
-  **Situation       **Vision numérique cible**   **Écart**
-  actuelle**                                     
-
-  Dossiers papier   DME complet, intégré,        Très grand (structure,
-                    traçable                     sécurité, changements
-                                                 culturels)
-
-  Processus manuels Automatisation et            Écart technologique
-                    intégration                  majeur
-
-  Accès lent à      Accès en temps réel, mobile  Écart organisationnel et
-  l'information                                  infrastructurel
-
-  Sécurité faible,  Systèmes conformes ISO 27001 Risque légal important
-  non conforme Loi  et Loi 25                    
-  25                                             
-
-  Gestion des       Système informatisé (RFID,   Écart opérationnel
-  stocks manuelle   ERP)                         
-
-  Faible            Gouvernance structurée (ACM, Écart de maturité
-  gouvernance TI    IEEE, politiques de          organisationnelle
-                    sécurité)                    
-
-  Documentation     Documentation normalisée     Écart de qualité
-  faible            (bonnes pratiques)           opérationnelle
-  ----------------- ---------------------------- -------------------------
+<img width="933" height="502" alt="image" src="https://github.com/user-attachments/assets/68938d74-f23e-45a5-9a38-b0c3a98441a3" />
